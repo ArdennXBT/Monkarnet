@@ -14,7 +14,7 @@ export default defineConfig({
       manifest: {
         name: 'Orbizo',
         short_name: 'Orbizo',
-        description: 'Ton pitch en une phrase',
+        description: 'Gérez vos commandes, produits, stock et clients au même endroit.',
         start_url: '/',
         display: 'standalone',
         background_color: '#F1F0EC',

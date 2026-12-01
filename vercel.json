@@ -1,5 +1,9 @@
 {
   "rewrites": [
+    { "source": "/inscription", "destination": "/inscription/index.html" },
+    { "source": "/login", "destination": "/login/index.html" },
+    { "source": "/confidentialite", "destination": "/confidentialite/index.html" },
+    { "source": "/conditions", "destination": "/conditions/index.html" },
     {
       "source": "/((?!assets/).*)",
       "destination": "/index.html"

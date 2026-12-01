@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /commandes
+Disallow: /produits
+Disallow: /clients
+Disallow: /sous-comptes
+Disallow: /profil
+Disallow: /abonnement
+Disallow: /admin/
+Disallow: /verifier-email
+Disallow: /mot-de-passe-oublie
+Disallow: /reinitialiser-mot-de-passe
+
+Sitemap: https://orbizo.xyz/sitemap.xml
