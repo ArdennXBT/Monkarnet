@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#F1F0EC" />
 
 <title>Orbizo – Gestion de commandes, stock et clients pour commerçants</title>
-<meta name="description" content="Orbizo remplace les cahiers et Excel : suivez vos commandes en temps réel, gérez votre stock et voyez votre chiffre d’affaires et vos bénéfices d’un coup d’œil." />
+<meta name="description" content="Orbizo remplace les cahiers et Excel : suivez vos commandes en temps réel, gérez votre stock et voyez votre chiffre d’affaires et vos bénéfices d’un coup d’œil. Essai gratuit de 7 jours." />
 <link rel="canonical" href="https://orbizo.xyz/" />
 
 <meta property="og:type" content="website" />
@@ -30,9 +30,40 @@
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
   "url": "https://orbizo.xyz/",
-  "description": "Logiciel de gestion de commandes, de stock et de clients pour commerçants."
+  "description": "Logiciel de gestion de commandes, de stock et de clients pour commerçants.",
+  "offers": [
+    { "@type": "Offer", "name": "Mensuel", "price": "6.99", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Annuel", "price": "49.99", "priceCurrency": "USD" }
+  ]
 }
 </script>
+
+<script type="application/ld+json" data-home>
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Est-ce que je peux utiliser Orbizo depuis mon téléphone ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Orbizo fonctionne directement dans votre navigateur mobile, sans installation. Vous pouvez gérer votre commerce depuis votre téléphone, où que vous soyez." } },
+    { "@type": "Question", "name": "Combien de temps faut-il pour commencer ?", "acceptedAnswer": { "@type": "Answer", "text": "Quelques minutes suffisent. Créez votre compte, ajoutez vos premiers produits, et votre tableau de bord commence à se remplir dès votre première vente." } },
+    { "@type": "Question", "name": "Puis-je ajouter mes vendeurs ou ma comptable ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, avec les sous-comptes. Vous invitez votre équipe, vous attribuez un rôle à chacun, et vous décidez qui a accès à quoi." } },
+    { "@type": "Question", "name": "Mes données sont-elles en sécurité ?", "acceptedAnswer": { "@type": "Answer", "text": "Vos ventes, vos produits et vos clients sont sauvegardés automatiquement en ligne. Contrairement à un cahier, rien ne se perd, ne se mouille ou ne s’égare." } },
+    { "@type": "Question", "name": "Ça fonctionne même si j’ai beaucoup de produits ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Que vous ayez 10 ou 1000 produits, la recherche, les catégories et le calcul des marges restent instantanés." } },
+    { "@type": "Question", "name": "Comment puis-je payer mon abonnement ?", "acceptedAnswer": { "@type": "Answer", "text": "Depuis votre page Abonnement, vous pouvez vous abonner et payer par carte bancaire, en toute sécurité, en quelques clics." } },
+    { "@type": "Question", "name": "Puis-je essayer avant de m’engager ?", "acceptedAnswer": { "@type": "Answer", "text": "Bien sûr. Créez votre compte gratuitement et testez Orbizo avec vos vrais produits et vos vraies commandes, sans engagement." } }
+  ]
+}
+</script>
+
+<style>
+#root > main.static-fallback{font-family:Gabarito,Arial,sans-serif;color:#141310;background:#F1F0EC;max-width:760px;margin:0 auto;padding:24px 20px 48px;line-height:1.55}
+.static-fallback h1{font-size:2rem;line-height:1.15;margin:0 0 12px}
+.static-fallback h2{font-size:1.5rem;line-height:1.2;margin:40px 0 8px}
+.static-fallback h3{font-size:1.1rem;margin:20px 0 6px}
+.static-fallback p{margin:0 0 12px}
+.static-fallback ul{padding-left:20px;margin:0 0 12px}
+.static-fallback a{color:#141310}
+.static-fallback nav a{margin-right:14px}
+</style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,18 +72,139 @@
 </head>
 <body>
 <div id="root">
-  <!-- Contenu lu par les robots ; React le remplace au chargement -->
-  <main style="font-family: Gabarito, Arial, sans-serif; padding: 24px">
-    <h1>Orbizo : fini les cahiers et Excel</h1>
-    <p>Gérez vos commandes, produits et clients au même endroit.</p>
+  <!-- Contenu lu par les robots ; React le remplace au chargement. Ne pas ajouter de seconde balise main fermante : le script de pré-rendu en dépend. -->
+  <main class="static-fallback">
+    <nav aria-label="Navigation principale">
+      <a href="/">Orbizo</a>
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="#avantages">Avantages</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#faq">FAQ</a>
+      <a href="/login">Connexion</a>
+    </nav>
+
+    <p>Simplifie le quotidien des commerçants</p>
+    <h1>Orbizo : votre chiffre d’affaires, en temps réel.</h1>
+    <p>Fini les commandes copiées à la main et la caisse recomptée en fin de journée. Orbizo calcule tout pour vous, pendant que vos concurrents perdent encore du temps.</p>
+    <p><a href="/inscription">Essai gratuit 7 jours</a></p>
     <ul>
-      <li>Suivez vos commandes en temps réel</li>
-      <li>Gérez votre stock facilement</li>
-      <li>Voyez votre chiffre d’affaires et vos bénéfices d’un coup d’œil</li>
-      <li>Créez des sous-comptes pour vos employés</li>
+      <li>Tableau de bord Orbizo : chiffre d’affaires, bénéfice et commandes en temps réel</li>
+      <li>Suivi des commandes Orbizo par statut : en attente, en cours, livrée, en litige</li>
+      <li>Catalogue produits Orbizo avec photos, prix et stock</li>
+      <li>Fiches clients Orbizo avec historique et coordonnées</li>
     </ul>
-    <p>Tableau de bord, commandes, produits, clients et abonnement dans une seule application.</p>
-    <a href="/inscription">Essayez gratuitement</a>
+
+    <h2>Fini le cahier. Votre commerce mérite mieux.</h2>
+    <p>Voici ce qui change concrètement, dès le premier jour avec Orbizo.</p>
+    <h3>Zéro calcul</h3>
+    <p>Chiffre d’affaires, commandes, meilleur produit du mois. Orbizo met tout à jour pour vous, en temps réel.</p>
+    <h3>Marges automatiques</h3>
+    <p>Chaque produit affiche sa marge en francs et en pourcentage. Plus jamais de calculette ni d’erreur.</p>
+    <h3>Fini les clients anonymes</h3>
+    <p>Chaque vente construit le profil de votre client. Retrouvez qui a acheté quoi, en une recherche.</p>
+    <h3>Une équipe, sous contrôle</h3>
+    <p>Ajoutez votre équipe sans perdre le contrôle. Chacun a un rôle, un accès, des limites que vous fixez.</p>
+
+    <h2>Fonctionnalités : une page pour chaque partie de votre activité</h2>
+    <p>Rien de superflu. Chaque page fait le travail que vous faites dans votre cahier en plus rapide.</p>
+    <h3>01 – Tableau de bord</h3>
+    <p><strong>Votre activité, comprise en un coup d’œil.</strong> Le chiffre d’affaires du jour, le nombre de commandes et votre produit qui se vend le mieux, réunis sur un seul écran, actualisés en continu.</p>
+    <ul>
+      <li>Vue Jour, Semaine, Mois ou Année en un clic</li>
+      <li>Graphique d’évolution des ventes heure par heure</li>
+      <li>Produit star du mois mis en avant automatiquement</li>
+    </ul>
+    <h3>02 – Commandes</h3>
+    <p><strong>Chaque commande, à sa place.</strong> Créez, suivez et retrouvez chaque commande sans fouiller dans un carnet. Un statut clair, à chaque étape.</p>
+    <ul>
+      <li>Nouvelle commande en un clic</li>
+      <li>Recherche par nom ou téléphone du client</li>
+      <li>Filtrage par statut : en attente, en cours, livrée</li>
+    </ul>
+    <h3>03 – Produits</h3>
+    <p><strong>Votre catalogue sait ce qui vous rapporte.</strong> Prix de vente, prix d’achat, stock et marge : tout est calculé automatiquement pour chaque article, en montant et en pourcentage.</p>
+    <ul>
+      <li>Marge calculée en temps réel pour chaque produit</li>
+      <li>Suivi du stock disponible</li>
+      <li>Organisation par catégories</li>
+    </ul>
+    <h3>04 – Clients</h3>
+    <p><strong>Chaque client, avec son historique.</strong> Fini les numéros griffonnés sur un bout de papier. Vos clients sont enregistrés, classés et prêts à être recontactés.</p>
+    <ul>
+      <li>Recherche par nom ou numéro de téléphone</li>
+      <li>Classement automatique des meilleurs clients</li>
+      <li>Filtres par période d’achat</li>
+    </ul>
+    <h3>05 – Sous-comptes</h3>
+    <p><strong>Votre équipe, avec les bons accès.</strong> Invitez votre comptable ou vos vendeurs, attribuez-leur un rôle, et gardez le contrôle total sur qui voit quoi.</p>
+    <ul>
+      <li>Jusqu’à 3 sous-comptes par commerce</li>
+      <li>Rôles personnalisés (vendeur, comptable...)</li>
+      <li>Modification ou suppression d’un accès à tout moment</li>
+    </ul>
+
+    <h2>Tarifs : essayez 7 jours, décidez ensuite en toute confiance</h2>
+    <p>Accès complet à Orbizo dès l’inscription, sans carte bancaire. À la fin de l’essai, choisissez la formule qui vous convient.</p>
+    <h3>Mensuel : 6,99 $ / mois</h3>
+    <p>Facturé chaque mois. Idéal pour tester Orbizo à votre rythme.</p>
+    <ul>
+      <li>Essai gratuit de 7 jours inclus</li>
+      <li>Dashboard, commandes, produits et clients</li>
+      <li>Jusqu’à 3 sous-comptes</li>
+      <li>Résiliation possible à tout moment</li>
+    </ul>
+    <p><a href="/inscription">Commencer l’essai gratuit</a></p>
+    <h3>Annuel : 49,99 $ / an</h3>
+    <p>Payez une fois par an et oubliez la facturation mensuelle. Au lieu de 84 $, soit 40 % d’économie.</p>
+    <ul>
+      <li>Essai gratuit de 7 jours inclus</li>
+      <li>Dashboard, commandes, produits et clients</li>
+      <li>Jusqu’à 3 sous-comptes</li>
+      <li>34 $ d’économie sur l’année</li>
+    </ul>
+    <p><a href="/inscription?plan=annuel">Choisir l’abonnement annuel</a></p>
+    <p>Sans carte bancaire pour l’essai.</p>
+
+    <h2>Questions fréquentes : tout ce que vous vous demandez avant de commencer</h2>
+    <h3>Est-ce que je peux utiliser Orbizo depuis mon téléphone ?</h3>
+    <p>Oui. Orbizo fonctionne directement dans votre navigateur mobile, sans installation. Vous pouvez gérer votre commerce depuis votre téléphone, où que vous soyez.</p>
+    <h3>Combien de temps faut-il pour commencer ?</h3>
+    <p>Quelques minutes suffisent. Créez votre compte, ajoutez vos premiers produits, et votre tableau de bord commence à se remplir dès votre première vente.</p>
+    <h3>Puis-je ajouter mes vendeurs ou ma comptable ?</h3>
+    <p>Oui, avec les sous-comptes. Vous invitez votre équipe, vous attribuez un rôle à chacun, et vous décidez qui a accès à quoi.</p>
+    <h3>Mes données sont-elles en sécurité ?</h3>
+    <p>Vos ventes, vos produits et vos clients sont sauvegardés automatiquement en ligne. Contrairement à un cahier, rien ne se perd, ne se mouille ou ne s’égare.</p>
+    <h3>Ça fonctionne même si j’ai beaucoup de produits ?</h3>
+    <p>Oui. Que vous ayez 10 ou 1000 produits, la recherche, les catégories et le calcul des marges restent instantanés.</p>
+    <h3>Comment puis-je payer mon abonnement ?</h3>
+    <p>Depuis votre page Abonnement, vous pouvez vous abonner et payer par carte bancaire, en toute sécurité, en quelques clics.</p>
+    <h3>Puis-je essayer avant de m’engager ?</h3>
+    <p>Bien sûr. Créez votre compte gratuitement et testez Orbizo avec vos vrais produits et vos vraies commandes, sans engagement.</p>
+
+    <h2>Le cahier a fait de son mieux. Place au digital.</h2>
+    <p>Essai gratuit de 7 jours, sans carte bancaire. Aucun engagement.</p>
+    <p><a href="/inscription">Passez au digital dès aujourd’hui</a></p>
+
+    <footer>
+      <h2>Orbizo</h2>
+      <h3>Produit</h3>
+      <ul>
+        <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+        <li><a href="#avantages">Avantages</a></li>
+        <li><a href="#tarifs">Tarifs</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <h3>Réseaux sociaux</h3>
+      <ul>
+        <li><a href="https://www.facebook.com/ardenntradex" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://x.com/ArdennXBT" rel="noopener noreferrer">X (Twitter)</a></li>
+      </ul>
+      <h3>Légal</h3>
+      <ul>
+        <li><a href="/confidentialite">Confidentialité</a></li>
+        <li><a href="/conditions">Conditions d’utilisation</a></li>
+      </ul>
+    </footer>
   </main>
 </div>
 <script type="module" src="/src/main.jsx"></script>

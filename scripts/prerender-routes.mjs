@@ -12,6 +12,7 @@ const pages = [
       'Créez votre compte Orbizo et gérez vos commandes, votre stock et vos clients au même endroit. Essayez gratuitement.',
     h1: 'Créer votre compte Orbizo',
     body: `<p>Rejoignez Orbizo pour suivre vos commandes en temps réel, gérer votre stock et voir votre chiffre d’affaires et vos bénéfices d’un coup d’œil.</p>
+    <p>Essai gratuit de 7 jours, sans carte bancaire. Aucun engagement.</p>
     <p><a href="/login">Vous avez déjà un compte ? Connectez-vous</a></p>`,
   },
   {
@@ -60,14 +61,22 @@ for (const p of pages) {
   html = swap(html, /<meta\s+property="og:title"[^>]*>/, `<meta property="og:title" content="${escAttr(p.title)}" />`, 'og:title')
   html = swap(html, /<meta\s+property="og:description"[^>]*>/, `<meta property="og:description" content="${escAttr(p.description)}" />`, 'og:description')
   html = swap(html, /<meta\s+property="og:url"[^>]*>/, `<meta property="og:url" content="${url}" />`, 'og:url')
+  // Retire les données structurées réservées à la page d'accueil (FAQ)
+  html = html.replace(/<script[^>]*\sdata-home[^>]*>[\s\S]*?<\/script>\s*/g, '')
   html = swap(
     html,
     /<div id="root">[\s\S]*?<\/main>\s*<\/div>/,
     `<div id="root">
-  <main style="font-family: Gabarito, Arial, sans-serif; padding: 24px">
+  <main class="static-fallback">
+    <nav aria-label="Navigation principale">
+      <a href="/">Orbizo</a>
+      <a href="/login">Connexion</a>
+      <a href="/inscription">Essai gratuit</a>
+    </nav>
     <h1>${p.h1}</h1>
     ${p.body}
     <p><a href="/">Retour à l’accueil Orbizo</a></p>
+    <p><a href="/confidentialite">Confidentialité</a> · <a href="/conditions">Conditions d’utilisation</a></p>
   </main>
 </div>`,
     'bloc #root',
